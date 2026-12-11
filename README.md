@@ -4,6 +4,8 @@
 
 <div align="center">
 
+English|<a href="https://github.com/ujshsnsoo/Second-hand-Exchange">中文</a>
+
 In today’s digital age, our transaction records are frequently bundled, centrally stored, scrutinized, and exploited—leading to the creation of user profiles, the exposure of private information, the arbitrary removal of listings, or the freezing of assets.
 
 
@@ -11,7 +13,7 @@ In today’s digital age, our transaction records are frequently bundled, centra
 To break free from these constraints, we created the
 “DRGX Exchange”
 —a platform dedicated to anonymous and secure cryptocurrency trading.
-
+An anonymous exchange operating on the [SimpleX](https://simplex.chat/zh_Hans/) chat platform
 
 1. Here, you retain full control over your own transaction data and the power to make your own choices.
 
